@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://handbook-zhl8sb.theriverbedandbreakfast.com.au/sitemap.xml
